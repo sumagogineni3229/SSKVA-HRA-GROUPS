@@ -18,7 +18,6 @@ import founder from "../assets/founder.png";
 import founderVisionPortrait from "../assets/founder-vision-portrait.jpg";
 import founderMessagePortrait from "../assets/founder-message-portrait.jpg";
 import founderpic2 from "../assets/founderpic2.png";
-import founderwithcbn from "../assets/founderwithcbn.png";
 import founderwithcbn2 from "../assets/founderwithcbn2.png";
 import founderGallery1 from "../assets/founder-gallery-1.jpg";
 import founderGallery2 from "../assets/founder-gallery-2.jpg";
@@ -688,63 +687,6 @@ const founderStyles = `
   font-size: 19px;
 
   font-weight: 500;
-}
-
-/* =========================================================
-   SMALL HERO PHOTOS
-========================================================= */
-
-.fp-floating-photo {
-  position: absolute;
-
-  z-index: 7;
-
-  padding: 7px;
-
-  background:
-    #fff8ec;
-
-  box-shadow:
-    0 20px 50px
-    rgba(0,0,0,.4);
-}
-
-.fp-floating-photo img {
-  width: 100%;
-  height: 100%;
-
-  object-fit: contain;
-
-  background:
-    #d4c1a7;
-}
-
-.fp-floating-two {
-  width: 175px;
-  height: 145px;
-
-  right: -4%;
-  top: 5px;
-
-  transform:
-    rotate(5deg);
-
-  animation:
-    fpFloatTwo 6.5s ease-in-out infinite;
-}
-
-@keyframes fpFloatTwo {
-  0%,100% {
-    transform:
-      rotate(5deg)
-      translateY(0);
-  }
-
-  50% {
-    transform:
-      rotate(7deg)
-      translateY(12px);
-  }
 }
 
 /* =========================================================
@@ -1690,16 +1632,6 @@ const founderStyles = `
     right: 4%;
   }
 
-  .fp-floating-two {
-    width: 125px;
-    height: 105px;
-  }
-
-  .fp-floating-two {
-    right: -1px;
-    top: 8px;
-  }
-
   .fp-seal {
     width: 108px;
     height: 108px;
@@ -2079,16 +2011,6 @@ export default function Founder() {
               </div>
 
 
-              <div className="fp-floating-photo fp-floating-two">
-
-                <img
-                  src={founderwithcbn}
-                  alt="కత్తిమండ ప్రతాప్ కుమార్ కార్యక్రమం"
-                />
-
-              </div>
-
-
             </div>
 
           </div>
@@ -2164,8 +2086,8 @@ export default function Founder() {
 
               <Achievement
                 icon={Feather}
-                title="మహాకవి గుర్రం జాషువా కవి ప్రభుత్వ పురస్కారం"
-                text="మహాకవి గుర్రం జాషువా కవి ప్రభుత్వ పురస్కారాన్ని అందుకున్నారు."
+                title="పద్మభూషణ్ గుర్రం జాషువా కవి ప్రభుత్వ పురస్కారం"
+                text="పద్మభూషణ్ గుర్రం జాషువా కవి ప్రభుత్వ పురస్కారాన్ని అందుకున్నారు."
               />
 
               <Achievement

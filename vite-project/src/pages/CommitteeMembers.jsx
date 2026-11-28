@@ -5,84 +5,84 @@ import { Link } from "react-router-dom";
 const members = [
   {
     id: 1,
-    name: "శ్రీ సభ్యులు ౧",
+    name: "శ్రీ సభ్యులు 1",
     role: "రాష్ట్ర సమన్వయకర్త",
     district: "హైదరాబాద్",
     category: "రాష్ట్ర కమిటీ",
   },
   {
     id: 2,
-    name: "శ్రీ సభ్యులు ౨",
+    name: "శ్రీ సభ్యులు 2",
     role: "సాహిత్య సమన్వయకర్త",
     district: "వరంగల్",
     category: "సాహిత్య కమిటీ",
   },
   {
     id: 3,
-    name: "శ్రీ సభ్యులు ౩",
+    name: "శ్రీ సభ్యులు 3",
     role: "సాంస్కృతిక సమన్వయకర్త",
     district: "కరీంనగర్",
     category: "సాంస్కృతిక కమిటీ",
   },
   {
     id: 4,
-    name: "శ్రీ సభ్యులు ౪",
+    name: "శ్రీ సభ్యులు 4",
     role: "జిల్లా సమన్వయకర్త",
     district: "ఖమ్మం",
     category: "జిల్లా కమిటీ",
   },
   {
     id: 5,
-    name: "శ్రీ సభ్యులు ౫",
+    name: "శ్రీ సభ్యులు 5",
     role: "జిల్లా సమన్వయకర్త",
     district: "నల్గొండ",
     category: "జిల్లా కమిటీ",
   },
   {
     id: 6,
-    name: "శ్రీ సభ్యులు ౬",
+    name: "శ్రీ సభ్యులు 6",
     role: "యువజన సమన్వయకర్త",
     district: "సిద్దిపేట",
     category: "యువజన కమిటీ",
   },
   {
     id: 7,
-    name: "శ్రీ సభ్యులు ౭",
+    name: "శ్రీ సభ్యులు 7",
     role: "సాహిత్య ప్రతినిధి",
     district: "నిజామాబాద్",
     category: "సాహిత్య కమిటీ",
   },
   {
     id: 8,
-    name: "శ్రీ సభ్యులు ౮",
+    name: "శ్రీ సభ్యులు 8",
     role: "కళా ప్రతినిధి",
     district: "ఆదిలాబాద్",
     category: "సాంస్కృతిక కమిటీ",
   },
   {
     id: 9,
-    name: "శ్రీ సభ్యులు ౯",
+    name: "శ్రీ సభ్యులు 9",
     role: "జిల్లా సమన్వయకర్త",
     district: "మహబూబ్‌నగర్",
     category: "జిల్లా కమిటీ",
   },
   {
     id: 10,
-    name: "శ్రీ సభ్యులు ౧౦",
+    name: "శ్రీ సభ్యులు 10",
     role: "సాహిత్య ప్రతినిధి",
     district: "మెదక్",
     category: "సాహిత్య కమిటీ",
   },
   {
     id: 11,
-    name: "శ్రీ సభ్యులు ౧౧",
+    name: "శ్రీ సభ్యులు 11",
     role: "కళా సమన్వయకర్త",
     district: "సూర్యాపేట",
     category: "సాంస్కృతిక కమిటీ",
   },
   {
     id: 12,
-    name: "శ్రీ సభ్యులు ౧౨",
+    name: "శ్రీ సభ్యులు 12",
     role: "యువజన ప్రతినిధి",
     district: "కామారెడ్డి",
     category: "యువజన కమిటీ",
@@ -250,17 +250,17 @@ export default function CommitteeMembers() {
           <div className="intro-stats">
 
             <div className="stat">
-              <strong>౩౩</strong>
+              <strong>33</strong>
               <span>జిల్లాలు</span>
             </div>
 
             <div className="stat">
-              <strong>౧౫,౦౦౦+</strong>
+              <strong>15,000+</strong>
               <span>సభ్యులు</span>
             </div>
 
             <div className="stat">
-              <strong>౫</strong>
+              <strong>5</strong>
               <span>ప్రధాన విభాగాలు</span>
             </div>
 
@@ -485,7 +485,7 @@ export default function CommitteeMembers() {
             <h2>
               తెలంగాణలోని
               <br />
-              ౩౩ జిల్లాలు
+              33 జిల్లాలు
             </h2>
 
             <p>

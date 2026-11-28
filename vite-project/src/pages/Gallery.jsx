@@ -16,7 +16,7 @@ import note from "../assets/note.png";
 
 // Gallery images
 import galleryMedia31 from "../assets/gallery-media-31.jpg";
-import galleryMedia30 from "../assets/gallery-media-30.jpg";
+import galleryDanceSolo from "../assets/gallery-dance-solo.jpeg";
 import galleryMedia38 from "../assets/gallery-media-38.jpg";
 import galleryMedia37 from "../assets/gallery-media-37.jpg";
 import galleryMedia36 from "../assets/gallery-media-36.jpg";
@@ -46,6 +46,25 @@ import whatsapp20 from "../assets/gallery-whatsapp-20.jpg";
 import whatsapp21 from "../assets/gallery-whatsapp-21.jpg";
 import whatsapp22 from "../assets/gallery-whatsapp-22.jpg";
 import whatsapp23 from "../assets/gallery-whatsapp-23.jpg";
+import eventPhoto01 from "../assets/event-photo-01.jpeg";
+import eventPhoto02 from "../assets/event-photo-02.jpeg";
+import eventPhoto03 from "../assets/event-photo-03.jpeg";
+import eventPhoto04 from "../assets/event-photo-04.jpeg";
+import eventPhoto05 from "../assets/event-photo-05.jpeg";
+import eventPhoto06 from "../assets/event-photo-06.jpeg";
+import eventPhoto07 from "../assets/event-photo-07.jpeg";
+import eventPhoto08 from "../assets/event-photo-08.jpeg";
+import eventPhoto09 from "../assets/event-photo-09.jpeg";
+import eventPhoto10 from "../assets/event-photo-10.jpeg";
+import eventPhoto14 from "../assets/event-photo-14.jpeg";
+import eventPhoto16 from "../assets/event-photo-16.jpeg";
+import eventPhoto17 from "../assets/event-photo-17.jpeg";
+import eventPhoto18 from "../assets/event-photo-18.jpeg";
+import eventPhoto19 from "../assets/event-photo-19.jpeg";
+import eventPhoto20 from "../assets/event-photo-20.jpeg";
+import eventPhoto21 from "../assets/event-photo-21.jpeg";
+import eventPhoto22 from "../assets/event-photo-22.jpeg";
+import eventPhoto23 from "../assets/event-photo-23.jpeg";
 
 // About us images
 import kolatam from "../assets/aboutus/kolatam.png";
@@ -63,7 +82,7 @@ const galleryItems = [
   },
   {
     id: 2,
-    image: galleryMedia30,
+    image: galleryDanceSolo,
     category: "సాంస్కృతిక కార్యక్రమాలు",
     tag: "నృత్య ప్రదర్శనలు",
     title: "సాంస్కృతిక నృత్య వైభవం",
@@ -424,6 +443,158 @@ const galleryItems = [
     tag: "గౌరవం",
     title: "ప్రతిభావంతుల గౌరవ సభ",
     description: "సంస్థ కార్యక్రమాల్లో గౌరవించిన ప్రతిభావంతుల దృశ్యం.",
+  },
+  {
+    id: 46,
+    image: eventPhoto01,
+    category: "సంస్థ నాయకత్వం",
+    tag: "వ్యవస్థాపకులు",
+    title: "కళారత్న కత్తిమండ ప్రతాప్ కుమార్",
+    description: "శ్రీ శ్రీ కళావేదిక వ్యవస్థాపకుల చిత్రం.",
+  },
+  {
+    id: 47,
+    image: eventPhoto02,
+    category: "సాంస్కృతిక కార్యక్రమాలు",
+    tag: "నాటక ప్రదర్శన",
+    title: "సాంస్కృతిక నాటక ప్రదర్శన",
+    description: "సంప్రదాయ వేషధారణతో కళాకారులు ప్రదర్శించిన కార్యక్రమం.",
+  },
+  {
+    id: 48,
+    image: eventPhoto03,
+    category: "సాహిత్య కార్యక్రమాలు",
+    tag: "సభ",
+    title: "సాహిత్య సభలో పాల్గొన్న సభికులు",
+    description: "కార్యక్రమానికి హాజరైన సాహిత్యాభిమానులు.",
+  },
+  {
+    id: 49,
+    image: eventPhoto04,
+    category: "గౌరవ సత్కారాలు",
+    tag: "సత్కారం",
+    title: "సాహిత్య కార్యక్రమంలో సత్కారం",
+    description: "కార్యక్రమంలో అతిథిని సత్కరించిన సందర్భం.",
+  },
+  {
+    id: 50,
+    image: eventPhoto05,
+    category: "మీడియా విశేషాలు",
+    tag: "పత్రికా కథనం",
+    title: "ముఖ్యమంత్రి అభినందనలు – పత్రికా కథనం",
+    description: "కత్తిమండ ప్రతాప్ కుమార్‌కు ముఖ్యమంత్రి అభినందనలు తెలిపిన వార్త.",
+  },
+  {
+    id: 51,
+    image: eventPhoto06,
+    category: "మీడియా విశేషాలు",
+    tag: "వార్తాపత్రిక",
+    title: "కళావేదిక విశేషాలు – వార్తాపత్రిక",
+    description: "శ్రీ శ్రీ కళావేదిక కార్యక్రమంపై ప్రచురితమైన వార్తా కథనం.",
+  },
+  {
+    id: 52,
+    image: eventPhoto07,
+    category: "గౌరవ సత్కారాలు",
+    tag: "పురస్కారం",
+    title: "పురస్కార స్వీకరణ",
+    description: "ప్రజా ప్రతినిధుల సమక్షంలో పురస్కారం అందుకున్న సందర్భం.",
+  },
+  {
+    id: 53,
+    image: eventPhoto08,
+    category: "గౌరవ సత్కారాలు",
+    tag: "గౌరవ సభ",
+    title: "సాహిత్య వేదికపై సత్కార కార్యక్రమం",
+    description: "సాహిత్య, సాంస్కృతిక కార్యక్రమంలో పాల్గొన్న ప్రముఖులు.",
+  },
+  {
+    id: 54,
+    image: eventPhoto09,
+    category: "గౌరవ సత్కారాలు",
+    tag: "సన్మానం",
+    title: "విశిష్ట అతిథికి గౌరవ సత్కారం",
+    description: "పురస్కార ప్రదానంతో అతిథిని సత్కరించిన వేడుక.",
+  },
+  {
+    id: 55,
+    image: eventPhoto10,
+    category: "ప్రత్యేక క్షణాలు",
+    tag: "కార్యక్రమ జ్ఞాపకం",
+    title: "కార్యక్రమంలో పాల్గొన్న ప్రముఖులు",
+    description: "శ్రీ శ్రీ కళావేదిక కార్యక్రమంలో పాల్గొన్న సభ్యులు, అతిథులు.",
+  },
+  {
+    id: 56,
+    image: eventPhoto14,
+    category: "ప్రత్యేక క్షణాలు",
+    tag: "వేడుక",
+    title: "162వ కార్యక్రమ వేడుక",
+    description: "162వ కార్యక్రమాన్ని పురస్కరించుకుని నిర్వహించిన వేడుక.",
+  },
+  {
+    id: 57,
+    image: eventPhoto16,
+    category: "సాంస్కృతిక కార్యక్రమాలు",
+    tag: "స్వాగతం",
+    title: "అతిథులకు సంప్రదాయ స్వాగతం",
+    description: "సంప్రదాయ పద్ధతిలో అతిథులను స్వాగతించిన కార్యక్రమం.",
+  },
+  {
+    id: 58,
+    image: eventPhoto17,
+    category: "సాంస్కృతిక కార్యక్రమాలు",
+    tag: "జానపద కళలు",
+    title: "సాంస్కృతిక ఊరేగింపు",
+    description: "సంప్రదాయ సంగీతం, కళలతో సాగిన సాంస్కృతిక ఊరేగింపు.",
+  },
+  {
+    id: 59,
+    image: eventPhoto18,
+    category: "సాహిత్య కార్యక్రమాలు",
+    tag: "కవి సమ్మేళనం",
+    title: "170వ జాతీయ కవి సమ్మేళనం",
+    description: "170వ జాతీయ కవి సమ్మేళనంలో పాల్గొన్న అతిథులు, కవులు.",
+  },
+  {
+    id: 60,
+    image: eventPhoto19,
+    category: "గౌరవ సత్కారాలు",
+    tag: "పురస్కారం",
+    title: "ప్రతిభావంతులకు పురస్కార ప్రదానం",
+    description: "సాహిత్య, సాంస్కృతిక ప్రతిభకు గుర్తింపుగా పురస్కారం.",
+  },
+  {
+    id: 61,
+    image: eventPhoto20,
+    category: "గౌరవ సత్కారాలు",
+    tag: "సత్కారం",
+    title: "గౌరవ పురస్కార వేడుక",
+    description: "పురస్కార గ్రహీతను సత్కరించిన సందర్భం.",
+  },
+  {
+    id: 62,
+    image: eventPhoto21,
+    category: "గౌరవ సత్కారాలు",
+    tag: "సన్మానం",
+    title: "సాహితీవేత్తలకు సన్మానం",
+    description: "సాహిత్య సేవకులను గౌరవించిన వేడుక.",
+  },
+  {
+    id: 63,
+    image: eventPhoto22,
+    category: "సాహిత్య కార్యక్రమాలు",
+    tag: "సాహిత్య వేదిక",
+    title: "జాతీయ సాహిత్య కార్యక్రమం",
+    description: "జాతీయ స్థాయి సాహిత్య కార్యక్రమంలో పాల్గొన్న కవులు, అతిథులు.",
+  },
+  {
+    id: 64,
+    image: eventPhoto23,
+    category: "సాహిత్య కార్యక్రమాలు",
+    tag: "ప్రసంగం",
+    title: "కార్యక్రమంలో ప్రసంగిస్తున్న వక్త",
+    description: "సభా వేదికపై ప్రసంగిస్తున్న వక్త, సభికులు.",
   },
 ];
 

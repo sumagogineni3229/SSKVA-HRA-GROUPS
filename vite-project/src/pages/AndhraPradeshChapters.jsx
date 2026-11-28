@@ -38,13 +38,47 @@ const districts = [
   "నెల్లూరు (ఎస్‌పీఎస్‌ఆర్‌ నెల్లూరు)"
 ];
 
+const districtCommittees = {
+  "ఎన్టీఆర్": [
+    { designation: "కన్వీనర్", name: "డా. కొమ్ముల రవి గంగాధార శేషు కుమార్" },
+    { designation: "జిల్లా అధ్యక్షురాలు", name: "నాగపావని ఇళ్లపిళ్ళ" },
+    { designation: "గౌరవ అధ్యక్షురాలు", name: "వడ్డాది సుభద్ర" },
+    { designation: "మహిళా అధ్యక్షురాలు", name: "ఓగిరాల గాయత్రి" },
+    { designation: "ఉపాధ్యక్షుడు", name: "నూతలపాటి శ్రీనివాస్" },
+    { designation: "ప్రధాన కార్యదర్శి", name: "డా. అద్దంకి ప్రజాపతి" },
+    { designation: "మహిళా ప్రధాన కార్యదర్శి", name: "పర్వతనేని శ్రీలక్ష్మి" },
+    { designation: "ఆర్గనైజింగ్ కార్యదర్శి", name: "మోకా శ్రీవిద్య" },
+    { designation: "కార్యదర్శి", name: "సంధ్య జంగాల" },
+    { designation: "కార్యదర్శి", name: "గాయత్రి చిరుమామిళ్ళ" },
+    { designation: "గౌరవ సలహాదారుడు", name: "టి. రామచంద్రరాజు" },
+    { designation: "కార్యదర్శి", name: "కోన మదన్ మోహన్" },
+    { designation: "కార్యదర్శి", name: "కే. రాజ్యలక్ష్మి శశిధర్" },
+    { designation: "కార్యదర్శి", name: "చాగంటి రాణి" },
+    { designation: "ప్రచార కార్యదర్శి", name: "వి. విజయ శ్రీ దుర్గ" },
+  ],
+  "విశాఖపట్నం": [
+    { designation: "అధ్యక్షులు", name: "కొలచిన రామ జగన్నాద్" },
+    { designation: "మహిళా అధ్యక్షురాలు", name: "డా. శైలా భవాని" },
+    { designation: "రాష్ట్ర కార్యదర్శి", name: "వై. సూర్య నారాయణ రాజు" },
+    { designation: "జిల్లా ముఖ్య సలహాదారులు", name: "కే.వి.ఎస్. గౌరీపతి శాస్త్రి" },
+    { designation: "జిల్లా మహిళా అధ్యక్షురాలు", name: "కొల్లూరు స్వరాజ్యం రమణమ్మ" },
+    { designation: "జిల్లా కార్యదర్శి", name: "మోణంగి ప్రవీణ" },
+    { designation: "జిల్లా ప్రచార కార్యదర్శి", name: "సత్య కామఋషి" },
+    { designation: "రాష్ట్ర మహిళా కార్యదర్శి", name: "ఏలూరి ధర్మవతి" },
+    { designation: "జిల్లా కన్వీనర్", name: "యం. చంద్రశేఖర్" },
+    { designation: "రాష్ట్ర లీగల్ సెల్ కన్వీనర్", name: "మరువాడ భానోజీ" },
+  ],
+};
+
 const otherStates = [
   "కర్ణాటక",
-  "తమిళనాడు"
+  "తమిళనాడు",
+  "మహారాష్ట్ర"
 ];
 
 export default function AndhraPradeshChapters() {
   const [search, setSearch] = useState("");
+  const [selectedDistrict, setSelectedDistrict] = useState(null);
 
   const filteredDistricts = useMemo(() => {
     const value = search.trim().toLowerCase();
@@ -380,11 +414,46 @@ export default function AndhraPradeshChapters() {
 
                 const originalIndex =
                   districts.indexOf(district);
+                const hasCommittee =
+                  Boolean(districtCommittees[district]);
 
                 return (
                   <article
-                    className="district-card"
+                    className={`district-card ${
+                      hasCommittee ? "district-card--interactive" : ""
+                    }`}
                     key={district}
+                    role={hasCommittee ? "button" : undefined}
+                    tabIndex={hasCommittee ? 0 : undefined}
+                    aria-haspopup={hasCommittee ? "dialog" : undefined}
+                    aria-label={
+                      hasCommittee
+                        ? `${district} జిల్లా కార్యవర్గ వివరాలు చూడండి`
+                        : undefined
+                    }
+                    aria-expanded={
+                      hasCommittee
+                        ? selectedDistrict === district
+                        : undefined
+                    }
+                    onClick={
+                      hasCommittee
+                        ? () => setSelectedDistrict(district)
+                        : undefined
+                    }
+                    onKeyDown={
+                      hasCommittee
+                        ? (event) => {
+                            if (
+                              event.key === "Enter" ||
+                              event.key === " "
+                            ) {
+                              event.preventDefault();
+                              setSelectedDistrict(district);
+                            }
+                          }
+                        : undefined
+                    }
                   >
 
                     <div className="district-number">
@@ -582,6 +651,52 @@ export default function AndhraPradeshChapters() {
 
       </section>
 
+      {selectedDistrict && (
+        <div
+          className="district-committee-overlay"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) {
+              setSelectedDistrict(null);
+            }
+          }}
+        >
+          <section
+            className="district-committee-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="district-committee-title"
+          >
+            <header className="district-committee-header">
+              <div>
+                <span>జిల్లా కార్యవర్గం</span>
+                <h2 id="district-committee-title">
+                  {selectedDistrict}
+                </h2>
+              </div>
+              <button
+                type="button"
+                className="district-committee-close"
+                onClick={() => setSelectedDistrict(null)}
+                aria-label="వివరాలను మూసివేయండి"
+              >
+                <X size={20} />
+              </button>
+            </header>
+
+            <div className="district-committee-list">
+              {districtCommittees[selectedDistrict].map((member) => (
+                <div
+                  className="district-committee-member"
+                  key={`${member.designation}-${member.name}`}
+                >
+                  <span>{member.designation}</span>
+                  <strong>{member.name}</strong>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      )}
 
       {/* =====================================================
           PAGE CSS
@@ -2030,6 +2145,31 @@ export default function AndhraPradeshChapters() {
         }
 
 
+        .district-card--interactive {
+
+          cursor:
+            pointer;
+
+          text-align:
+            left;
+
+          font:
+            inherit;
+
+        }
+
+
+        .district-card--interactive:focus-visible {
+
+          outline:
+            3px solid #b58b43;
+
+          outline-offset:
+            3px;
+
+        }
+
+
         .district-card:hover::before {
 
           transform:
@@ -2202,6 +2342,231 @@ export default function AndhraPradeshChapters() {
             background .25s ease,
             color .25s ease,
             transform .25s ease;
+
+        }
+
+
+        .district-committee-overlay {
+
+          position:
+            fixed;
+
+          inset:
+            0;
+
+          z-index:
+            1000;
+
+          display:
+            flex;
+
+          align-items:
+            center;
+
+          justify-content:
+            center;
+
+          padding:
+            20px;
+
+          background:
+            rgba(24, 8, 13, .72);
+
+          backdrop-filter:
+            blur(5px);
+
+        }
+
+
+        .district-committee-dialog {
+
+          width:
+            min(760px, 100%);
+
+          max-height:
+            85vh;
+
+          overflow-y:
+            auto;
+
+          padding:
+            30px;
+
+          border:
+            1px solid #d5ad65;
+
+          background:
+            #fffdf9;
+
+          box-shadow:
+            0 24px 70px rgba(0,0,0,.3);
+
+          font-family:
+            "Noto Sans Telugu",
+            sans-serif;
+
+        }
+
+
+        .district-committee-header {
+
+          display:
+            flex;
+
+          align-items:
+            flex-start;
+
+          justify-content:
+            space-between;
+
+          gap:
+            18px;
+
+          margin-bottom:
+            22px;
+
+          padding-bottom:
+            17px;
+
+          border-bottom:
+            1px solid #eadcc4;
+
+        }
+
+
+        .district-committee-header span {
+
+          color:
+            #9b7740;
+
+          font-size:
+            11px;
+
+          font-weight:
+            700;
+
+        }
+
+
+        .district-committee-header h2 {
+
+          margin:
+            4px 0 0;
+
+          color:
+            #651d2b;
+
+          font-family:
+            "Noto Serif Telugu",
+            serif;
+
+          font-size:
+            24px;
+
+        }
+
+
+        .district-committee-close {
+
+          width:
+            40px;
+
+          height:
+            40px;
+
+          display:
+            grid;
+
+          place-items:
+            center;
+
+          flex:
+            0 0 auto;
+
+          border:
+            1px solid #e5d9ca;
+
+          background:
+            #fcf8f2;
+
+          color:
+            #651d2b;
+
+          cursor:
+            pointer;
+
+        }
+
+
+        .district-committee-close:hover {
+
+          background:
+            #f2e7d8;
+
+        }
+
+
+        .district-committee-list {
+
+          display:
+            grid;
+
+          grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+          gap:
+            11px;
+
+        }
+
+
+        .district-committee-member {
+
+          display:
+            flex;
+
+          flex-direction:
+            column;
+
+          gap:
+            5px;
+
+          padding:
+            13px 15px;
+
+          border-left:
+            3px solid #b58b43;
+
+          background:
+            #f8f2e8;
+
+        }
+
+
+        .district-committee-member span {
+
+          color:
+            #8f6e3e;
+
+          font-size:
+            11px;
+
+          font-weight:
+            700;
+
+        }
+
+
+        .district-committee-member strong {
+
+          color:
+            #4b2730;
+
+          font-size:
+            13px;
+
+          line-height:
+            1.8;
 
         }
 
@@ -3010,6 +3375,32 @@ export default function AndhraPradeshChapters() {
 
             min-height:
               105px;
+
+          }
+
+          .district-committee-overlay {
+
+            padding:
+              12px;
+
+          }
+
+
+          .district-committee-dialog {
+
+            max-height:
+              90vh;
+
+            padding:
+              21px 17px;
+
+          }
+
+
+          .district-committee-list {
+
+            grid-template-columns:
+              1fr;
 
           }
 
