@@ -4,29 +4,25 @@ import React from "react";
 import founder from "../assets/founder.png";
 import publicationsFounderPortrait from "../assets/publications-founder-portrait.jpg";
 import founderwithcbn from "../assets/founderwithcbn.png";
-import writings from "../assets/aboutus/writings.jpg";
 import imag1 from "../assets/imag1.png";
 import imag2 from "../assets/imag2.png";
 import imag3 from "../assets/imag3.png";
 import note from "../assets/note.png";
+import pressClipping01 from "../assets/publications-press-01.jpeg";
+import pressClipping02 from "../assets/publications-press-02.jpeg";
+import pressClipping03 from "../assets/publications-press-03.jpeg";
+import pressClipping04 from "../assets/publications-press-04.jpeg";
+import pressClipping05 from "../assets/publications-press-05.jpeg";
+import pressClipping06 from "../assets/publications-press-06.jpeg";
+import pressClipping07 from "../assets/publications-press-07.jpeg";
+import pressClipping08 from "../assets/publications-press-08.jpeg";
+import eventPressClipping01 from "../assets/event-photo-05.jpeg";
+import eventPressClipping02 from "../assets/event-photo-06.jpeg";
+import eventPressClipping03 from "../assets/event-photo-11.jpeg";
 
 const literarySections = [
   {
     number: "01",
-    title: "కవిత్వంలో ఒక జీవన స్వరం",
-    subtitle: "THE VOICE OF POETRY",
-    image: writings,
-    verse: [
-      "భావానికి భాషనిచ్చి...",
-      "భాషకు భావాన్ని అద్దుతూ...",
-      "మనసులో మెదిలిన ప్రతి ఆలోచనను",
-      "అక్షరాల హారంగా మలిచే ప్రయాణం."
-    ],
-    description:
-      "కవిత్వం అనేది కేవలం పదాల కలయిక కాదు. ఒక మనసు మరో మనసుతో మాట్లాడే మాధ్యమం. కత్తిమండ ప్రతాప్ కుమార్ గారి సాహిత్య ప్రస్థానంలో కవిత్వం ఒక ముఖ్యమైన వ్యక్తీకరణ.",
-  },
-  {
-    number: "02",
     title: "రచనలో సామాజిక స్పృహ",
     subtitle: "WRITING WITH A PURPOSE",
     image: imag1,
@@ -40,7 +36,7 @@ const literarySections = [
       "రచన సమాజాన్ని ప్రశ్నించగలదు, ఆలోచింపజేయగలదు, మార్పుకు దారిచూపగలదు. సాహిత్యాన్ని సామాజిక చైతన్యానికి సాధనంగా చూడాలనే దృక్పథం ఈ ప్రయాణంలో కనిపిస్తుంది.",
   },
   {
-    number: "03",
+    number: "02",
     title: "తెలుగు భాషకు అక్షర నివాళి",
     subtitle: "A TRIBUTE TO TELUGU",
     image: imag2,
@@ -54,7 +50,7 @@ const literarySections = [
       "తెలుగు భాషలోని మాధుర్యం, సాహిత్యంలోని వైవిధ్యం, సంస్కృతిలోని విలువలు ప్రపంచానికి చేరాలనే ఆకాంక్షతో సాగుతున్న సాహిత్య సేవ.",
   },
   {
-    number: "04",
+    number: "03",
     title: "కళలకు ఒక గౌరవ వేదిక",
     subtitle: "RECOGNISING CREATIVE TALENT",
     image: imag3,
@@ -68,7 +64,7 @@ const literarySections = [
       "కొత్త కవులు, రచయితలు, కళాకారులు మరియు సృజనాత్మక ప్రతిభావంతులకు వేదిక కల్పించాలనే సంకల్పమే శ్రీ శ్రీ కళావేదిక సాహిత్య ప్రస్థానానికి బలం.",
   },
   {
-    number: "05",
+    number: "04",
     title: "సాహిత్యం నుంచి సేవ వరకు",
     subtitle: "LITERATURE INTO SERVICE",
     image: note,
@@ -87,10 +83,24 @@ const honours = [
   "ఆంధ్రప్రదేశ్ ప్రభుత్వ కళారత్న అవార్డు గ్రహీత",
   "ఆంధ్రప్రదేశ్ సాహిత్య అకాడమి పూర్వ సభ్యులు",
   "పద్మభూషణ్ బోయి భీమన్న కవి ప్రభుత్వ జీవిత సాఫల్య పురస్కార గ్రహీత",
-  "మహాకవి గుర్రం జాషువా కవి ప్రభుత్వ పురస్కార గ్రహీత",
+  "పద్మభూషణ్ గుర్రం జాషువా కవి ప్రభుత్వ పురస్కార గ్రహీత",
   "ప్రభుత్వ ఉగాది పురస్కార గ్రహీత",
   "ఆంధ్రప్రదేశ్ రాష్ట్ర సాహిత్య అకాడమి పురస్కార గ్రహీత",
   "మీడియా అకాడమీ తెలుగు భాషా పురస్కార గ్రహీత",
+];
+
+const pressClippings = [
+  pressClipping01,
+  pressClipping02,
+  pressClipping03,
+  pressClipping04,
+  pressClipping05,
+  pressClipping06,
+  pressClipping07,
+  pressClipping08,
+  eventPressClipping01,
+  eventPressClipping02,
+  eventPressClipping03,
 ];
 
 export default function Publications() {
@@ -298,6 +308,49 @@ export default function Publications() {
         .lit-verse-section {
           padding: 85px 0 95px;
           background: #f5eee5;
+        }
+
+        .lit-press-section {
+          padding: 85px 0 95px;
+          background: #fffdf9;
+        }
+
+        .lit-press-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 24px;
+        }
+
+        .lit-press-card {
+          margin: 0;
+          overflow: hidden;
+          border: 1px solid rgba(117,30,56,.1);
+          background: white;
+          box-shadow: 0 10px 35px rgba(66,20,38,.06);
+        }
+
+        .lit-press-image {
+          height: 390px;
+          padding: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #f2ece4;
+        }
+
+        .lit-press-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+        }
+
+        .lit-press-card figcaption {
+          padding: 13px 18px;
+          border-top: 1px solid rgba(196,161,107,.25);
+          color: #8d6426;
+          font-size: 12px;
+          font-weight: 700;
         }
 
         .lit-section-heading {
@@ -644,6 +697,7 @@ export default function Publications() {
 
           .lit-founder,
           .lit-verse-section,
+          .lit-press-section,
           .lit-honours,
           .lit-organisation {
             padding: 60px 0;
@@ -679,6 +733,15 @@ export default function Publications() {
 
           .lit-writing-content {
             padding: 23px 18px;
+          }
+
+          .lit-press-grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+          }
+
+          .lit-press-image {
+            height: 350px;
           }
 
           .lit-poem {
@@ -863,6 +926,41 @@ export default function Publications() {
                   </div>
                 </div>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PRESS CLIPPINGS */}
+      <section className="lit-press-section">
+        <div className="lit-container">
+          <div className="lit-section-heading">
+            <span className="lit-eyebrow">
+              PRESS COVERAGE
+            </span>
+            <h2>
+              వార్తాపత్రికల్లో శ్రీ శ్రీ కళావేదిక
+            </h2>
+            <p>
+              వివిధ పత్రికల్లో ప్రచురితమైన శ్రీ శ్రీ కళావేదిక
+              సాహిత్య, సాంస్కృతిక కార్యక్రమాల విశేషాలు.
+            </p>
+          </div>
+
+          <div className="lit-press-grid">
+            {pressClippings.map((image, index) => (
+              <figure className="lit-press-card" key={image}>
+                <div className="lit-press-image">
+                  <img
+                    src={image}
+                    alt={`పత్రికా ప్రచురణ ${index + 1}`}
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption>
+                  పత్రికా ప్రచురణ {String(index + 1).padStart(2, "0")}
+                </figcaption>
+              </figure>
             ))}
           </div>
         </div>

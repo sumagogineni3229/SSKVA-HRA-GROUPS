@@ -22,7 +22,7 @@ import {
 import celeb1 from "../assets/founderpic2.png";
 import celeb2 from "../assets/news.png";
 import founder from "../assets/founder.png";
-import founderPic from "../assets/founderpic2.png";
+import founderPic from "../assets/home-founder-story.jpg";
 import founderWithCbn from "../assets/founderwithcbn.png";
 import founderWithCbn2 from "../assets/founderwithcbn2.png";
 import homePhotoStoryThird from "../assets/home-photo-story-third.jpg";
@@ -36,28 +36,28 @@ import note from "../assets/note.png";
 
 const pillars = [
   {
-    number: "౦౧",
+    number: "01",
     icon: Feather,
     title: "సాహిత్యం",
     text:
       "కవిత్వం, కథ, నవల, వ్యాసం, విమర్శ, పరిశోధన వంటి సాహిత్య ప్రక్రియలకు ప్రోత్సాహం అందిస్తూ రచయితల సృజనకు గౌరవం కల్పించడం మా ప్రధాన సంకల్పం."
   },
   {
-    number: "౦౨",
+    number: "02",
     icon: Sparkles,
     title: "సంస్కృతి",
     text:
       "తెలుగు సంప్రదాయాలు, ఆచారాలు, భాషా వైభవం మరియు సాంస్కృతిక విలువలను భావితరాలకు పరిచయం చేస్తూ మన మూలాలను కాపాడటం."
   },
   {
-    number: "౦౩",
+    number: "03",
     icon: BookOpen,
     title: "కళలు",
     text:
       "సంగీతం, నృత్యం, చిత్రకళ, రంగస్థలం మరియు ఇతర కళారూపాలలో ప్రతిభను వెలికితీసి వారికి తగిన వేదికను అందించడం."
   },
   {
-    number: "౦౪",
+    number: "04",
     icon: HeartHandshake,
     title: "సామాజిక సేవ",
     text:
@@ -68,25 +68,25 @@ const pillars = [
 
 const journeyItems = [
   {
-    number: "౦౧",
+    number: "01",
     title: "ప్రతిభను గుర్తించడం",
     text:
       "ఎక్కడ ఉన్నా, ఏ వయస్సులో ఉన్నా, సృజనాత్మక ప్రతిభను గుర్తించి సరైన వేదికను అందించడం."
   },
   {
-    number: "౦౨",
+    number: "02",
     title: "గౌరవించడం",
     text:
       "కవులు, రచయితలు, కళాకారులు, సాహితీవేత్తలు మరియు సేవా ప్రతిభావంతులను గౌరవించడం."
   },
   {
-    number: "౦౩",
+    number: "03",
     title: "ప్రపంచానికి పరిచయం చేయడం",
     text:
       "తెలుగు ప్రతిభను ప్రాంతీయ పరిధిని దాటి జాతీయ మరియు అంతర్జాతీయ స్థాయికి తీసుకెళ్లడం."
   },
   {
-    number: "౦౪",
+    number: "04",
     title: "భావితరాలకు అందించడం",
     text:
       "మన భాష, సంస్కృతి, సాహిత్య విలువలను తదుపరి తరాలకు సజీవ వారసత్వంగా అందించడం."
@@ -98,7 +98,7 @@ const recognitionList = [
   "ఆంధ్రప్రదేశ్ ప్రభుత్వ కళారత్న అవార్డు గ్రహీత",
   "ఆంధ్రప్రదేశ్ సాహిత్య అకాడమి పూర్వ సభ్యులు",
   "పద్మభూషణ్ బోయి భీమన్న కవి ప్రభుత్వ జీవిత సాఫల్య పురస్కార గ్రహీత",
-  "మహాకవి గుర్రం జాషువా కవి ప్రభుత్వ పురస్కార గ్రహీత",
+  "పద్మభూషణ్ గుర్రం జాషువా కవి ప్రభుత్వ పురస్కార గ్రహీత",
   "ప్రభుత్వ ఉగాది పురస్కార గ్రహీత",
   "ఆంధ్రప్రదేశ్ రాష్ట్ర సాహిత్య అకాడమి పురస్కార గ్రహీత",
   "మీడియా అకాడమీ తెలుగు భాషా పురస్కార గ్రహీత"
@@ -178,6 +178,8 @@ export default function Home() {
               <br className="desktop-break" />
               తెలుగు సాహిత్యం...
               <br className="desktop-break" />
+              తెలుగు కలలు...
+              <br className="desktop-break" />
               తెలుగు సాంప్రదాయం.
             </p>
 
@@ -228,17 +230,9 @@ export default function Home() {
                 <div className="portrait-light" />
 
                 <div className="founder-nameplate">
-
                   <span>కళారత్న</span>
-
-                  <strong>
-                    కత్తిమండ ప్రతాప్ కుమార్
-                  </strong>
-
-                  <small>
-                    Founder & Chairman
-                  </small>
-
+                  <strong>కత్తిమండ ప్రతాప్ కుమార్</strong>
+                  <small>Founder &amp; Chairman</small>
                 </div>
 
               </div>
@@ -346,7 +340,7 @@ export default function Home() {
             <div className="intro-side-text">
 
               <span>
-                ౦౧
+                01
               </span>
 
               <p>
@@ -541,22 +535,6 @@ export default function Home() {
               </div>
 
 
-              <div className="founder-name-card">
-
-                <span>
-                  వ్యవస్థాపకులు
-                </span>
-
-                <strong>
-                  కళారత్న కత్తిమండ ప్రతాప్ కుమార్
-                </strong>
-
-                <small>
-                  శ్రీ శ్రీ కళావేదిక
-                </small>
-
-              </div>
-
             </div>
 
 
@@ -706,9 +684,9 @@ export default function Home() {
 
             <p>
 
-              ప్రతి నెలా నిర్వహించే కార్యక్రమాలు,
-              ప్రతి సత్కారం, ప్రతి పరిచయం,
-              ప్రతి కొత్త రచయిత — ఈ ప్రయాణంలోని
+              ప్రతీ నెలా నిర్వహించే కార్యక్రమాలు,
+              ప్రతిభకు సత్కారం, ప్రతీ పరిచయం,
+              ప్రతీ కొత్త రచయిత — ఈ ప్రయాణంలోని
               ఒక కొత్త అధ్యాయం.
 
             </p>
@@ -789,7 +767,7 @@ export default function Home() {
               />
 
               <div className="photo-label">
-                సాహిత్య సేవ
+                ఆంధ్రప్రదేశ్ రాష్ట్ర ముఖ్యమంత్రి శ్రీ నారా చంద్రబాబు నాయుడు గారి చేతుల మీదుగా, మంత్రి శ్రీ కందుల దుర్గేష్ గారి సమక్షంలో ప్రతాప్ గారు ప్రతిష్ఠాత్మకమైన హంస పురస్కారాన్ని అందుకుంటున్న సందర్భం.
               </div>
 
             </div>
@@ -2689,50 +2667,6 @@ export default function Home() {
 
         }
 
-        .founder-name-card {
-
-          padding: 18px 21px;
-
-          background: #b1843e;
-
-        }
-
-        .founder-name-card span {
-
-          display: block;
-
-          color: #f9edd9;
-
-          font-size: 8px;
-
-        }
-
-        .founder-name-card strong {
-
-          display: block;
-
-          margin-top: 5px;
-
-          color: white;
-
-          font-size: 16px;
-
-          font-weight: 500;
-
-        }
-
-        .founder-name-card small {
-
-          display: block;
-
-          margin-top: 3px;
-
-          color: #f1dfc0;
-
-          font-size: 8px;
-
-        }
-
         .founder-content h2 {
 
           margin: 15px 0;
@@ -3053,6 +2987,7 @@ export default function Home() {
           position: absolute;
 
           left: 16px;
+          right: 16px;
           bottom: 16px;
 
           padding: 8px 12px;
@@ -3062,6 +2997,7 @@ export default function Home() {
           color: #d8b66c;
 
           font-size: 9px;
+          line-height: 1.8;
 
         }
 
@@ -4429,12 +4365,6 @@ export default function Home() {
 
       .founder-image {
         box-shadow: 0 35px 80px rgba(0,0,0,.28);
-      }
-
-      .founder-name-card {
-        position: relative;
-        z-index: 3;
-        box-shadow: 0 18px 40px rgba(0,0,0,.18);
       }
 
       .photo-story-grid {

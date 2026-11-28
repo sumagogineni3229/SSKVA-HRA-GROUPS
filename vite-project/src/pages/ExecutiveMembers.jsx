@@ -23,7 +23,7 @@ const members = [
   {
     name: "కళారత్న కత్తిమండ ప్రతాప్ కుమార్",
     designation: "Founder & International Chairman",
-    image: "founder.png",
+    image: "founder-portrait-new.jpeg",
     featured: true,
     description:
       "ఒక అక్షరం సమాజాన్ని మార్చగలదనే నమ్మకంతో సాహిత్యానికి విశాలమైన వేదికను నిర్మించిన దార్శనికుడు. కవుల కలలకు రెక్కలు, రచయితల ప్రతిభకు గుర్తింపు, తెలుగు భాషకు ప్రపంచస్థాయి గౌరవం అందించాలనే సంకల్పమే ఆయన సాహిత్య ప్రయాణానికి స్ఫూర్తి.",
@@ -46,14 +46,6 @@ const members = [
     quote: "ప్రణాళికకు క్రమశిక్షణ తోడైతే... విజయం సాధ్యమవుతుంది.",
   },
   {
-    name: "ఈశ్వరి భూషణం",
-    designation: "General Secretary",
-    image: "జి. ఈశ్వరీ భూషణం.png",
-    description:
-      "బాధ్యతను నిబద్ధతగా, ప్రతి పనిని సమన్వయంగా మలచే సేవా దృక్పథానికి ప్రతిరూపంగా నిలుస్తున్నారు. సంస్థ ప్రయాణంలో క్రమబద్ధత, అనుబంధం మరియు సహకారానికి ప్రాధాన్యతనిస్తున్నారు.",
-    quote: "బాధ్యతను ప్రేమిస్తే... ప్రతి ప్రయత్నం ఒక విజయగాథ అవుతుంది.",
-  },
-  {
     name: "గరిమెళ్ల రాజేంద్ర ప్రసాద్",
     designation: "Youth Wing President",
     image: "గరిమెళ్ల రాజేంద్ర ప్రసాద్.png",
@@ -62,7 +54,7 @@ const members = [
     quote: "యువత కలలకు దారి చూపితే... రేపటి చరిత్ర వారే రాస్తారు.",
   },
   {
-    name: "గుత్తా హరిసర్వోత్తమ నాయుడు",
+    name: "గుత్తా హరి సర్వోత్తమ నాయుడు",
     designation: "State President",
     image: "గుత్తా హరి సర్వోత్తమ నాయుడు.png",
     description:
@@ -119,11 +111,9 @@ const members = [
   },
   {
     name: "జి. రామమూర్తి",
-    designation: "Executive Member",
+    designation: "జాతీయ గౌరవ సలహాదారు • శ్రీ శ్రీ కళావేదిక",
     image: "జి. రామమూర్తి.png",
-    description:
-      "మన సాహిత్య వారసత్వాన్ని గౌరవిస్తూ, దాని విలువలను కొత్త తరానికి పరిచయం చేయాలనే ఆలోచనకు మద్దతుగా నిలుస్తున్నారు.",
-    quote: "వారసత్వాన్ని కాపాడటం... భవిష్యత్తుకు వెలుగు ఇవ్వటం.",
+    description: "ప్రముఖ కవి • ఉపన్యాసకుడు • మోటివేషనల్ స్పీకర్",
   },
   {
     name: "డా. ఎర్ర సతీష్",
@@ -142,7 +132,7 @@ const members = [
     quote: "అక్షరాన్ని గౌరవిస్తే... ఆలోచనకు అమరత్వం లభిస్తుంది.",
   },
   {
-    name: "డా. టి. పార్ధ సారధి",
+    name: "డా. టి. పార్థ సారధి",
     designation: "Executive Member",
     image: "డా. టి. పార్ధ సారధి.png",
     description:
@@ -158,7 +148,7 @@ const members = [
     quote: "మంచి ఆలోచన పంచుకుంటే... మరెన్నో ఆలోచనలు పుడతాయి.",
   },
   {
-    name: "డా. పుల్లేటికుర్తి ఎస్. వి. శ్రీనుబాబు",
+    name: "డా. పుల్లేటికుర్తి ఎస్.వి. శ్రీనుబాబు",
     designation: "Executive Member",
     image: "డా. పుల్లేటికుర్తి ఎస్. వి. శ్రీనుబాబు.png",
     description:
@@ -174,7 +164,7 @@ const members = [
     quote: "సాహిత్యం కలిపే హృదయాలకు... దూరాలు ఉండవు.",
   },
   {
-    name: "డాక్టర్ బాల చంద్ర సాదే",
+    name: "డా. బాల చంద్ర సాదే",
     designation: "Executive Member",
     image: "డాక్టర్ బాల చంద్ర సాదే .png",
     description:
@@ -214,14 +204,6 @@ const members = [
     quote: "పుస్తకాలు పరిచయం చేస్తాయి... సాహిత్యం జీవితాన్ని మారుస్తుంది.",
   },
   {
-    name: "నూకల అశోక్ యాదవ్",
-    designation: "Executive Member",
-    image: "నూకల అశోక్ యాదవ్.png",
-    description:
-      "సంస్థ కార్యక్రమాల్లో భాగస్వామ్యం ద్వారా సాహిత్య, సాంస్కృతిక విలువలు మరింత విస్తరించాలనే లక్ష్యానికి తోడ్పడుతున్నారు.",
-    quote: "ప్రతి మంచి ప్రయత్నం... ఒక గొప్ప మార్పుకు నాంది.",
-  },
-  {
     name: "నూలి అనుపమ ప్రియదర్శిని",
     designation: "Executive Member",
     image: "నూలి అనుపమ ప్రియదర్శిని.png",
@@ -246,7 +228,7 @@ const members = [
     quote: "నిన్నటి సాహిత్యం... రేపటి తరానికి వెలుగు.",
   },
   {
-    name: "వి.వరలక్ష్మి",
+    name: "వి. వరలక్ష్మి",
     designation: "Executive Member",
     image: "వి . వరలక్ష్మి .png",
     description:
@@ -262,6 +244,56 @@ const members = [
     quote: "సేవతో కలిసిన సాహిత్యం... సమాజానికి స్ఫూర్తి.",
   },
 ];
+
+const president = {
+  name: "జి. ఈశ్వరీ భూషణం",
+  designation: "జాతీయ అధ్యక్షురాలు",
+  image: "eeswari-bhushanam.jpeg",
+  description:
+    "ప్రముఖ కవయిత్రి • రచయిత్రి • సమీక్షకురాలు • విద్యావేత్త",
+  quote: "🏅 రాష్ట్ర ప్రభుత్వ ఉత్తమ ఉపాధ్యాయ అవార్డు గ్రహీత",
+};
+
+const representative = {
+  name: "డా. జేమ్స్ డబ్ల్యూ. కొమ్ము (అమెరికా)",
+  designation: "శ్రీ శ్రీ కళావేదిక - అమెరికా దేశ ప్రతినిధి",
+  image: "james-kommu-usa.jpeg",
+  description:
+    "వ్యాపారవేత్త • ఆరోగ్యరంగ నిర్వాహకుడు • దాతృత్వవేత్త • సినీ నిర్మాత • సమాజ నాయకుడు",
+};
+
+const rosterOrder = [
+  "నూక సంపత్ కుమార్",
+  "కేతా శ్రీనివాస రావు",
+  "డా. టి. పార్థ సారధి",
+  "గుత్తా హరి సర్వోత్తమ నాయుడు",
+  "కట్ల భాగ్యలక్ష్మి",
+  "గరిమెళ్ల రాజేంద్ర ప్రసాద్",
+  "డేబా విజయ్ కుమార్",
+  "వై. కరుణాకర రావు",
+  "డా. ఎర్ర సతీష్",
+  "వి. వరలక్ష్మి",
+  "నల్లా భాగ్యలక్ష్మి",
+  "డా. పుల్లేటికుర్తి ఎస్.వి. శ్రీనుబాబు",
+  "బాలార్జున సత్యనారాయణ మాకే",
+  "ఫిజిక్స్ అరుణ్ కుమార్",
+  "కొలిచిన రామ జగన్నాథ్",
+  "ఓ కోయిలా నవీన్",
+  "డా. బాల చంద్ర సాదే",
+  "గుండాల రాకేష్",
+  "చిందం సునీత",
+  "శ్రీహరి కోటి",
+  "చప్పిడి రాజశేఖర్",
+  "డా. గుగాంపు",
+  "డా. కావూరి శ్రీనివాస శర్మ",
+  "నూలి అనుపమ ప్రియదర్శిని",
+  "డా. శ్రీనివాస్ వాసుదేవ్",
+  "దీపక్ న్యాతి",
+  "జి. రామమూర్తి",
+];
+const rosterOrderIndex = new Map(
+  rosterOrder.map((name, index) => [name, index])
+);
 
 function MemberImage({ member, featured = false }) {
   const [failed, setFailed] = useState(false);
@@ -294,21 +326,41 @@ export default function ExecutiveMembers() {
   const filteredMembers = useMemo(() => {
     const query = search.trim().toLowerCase();
 
-    return members.filter((member) => {
-      if (member.featured) return false;
-      if (!query) return true;
+    return members
+      .filter(
+        (member) =>
+          !member.featured && rosterOrderIndex.has(member.name)
+      )
+      .filter((member) => {
+        if (!query) return true;
 
-      return (
-        member.name.toLowerCase().includes(query) ||
-        member.designation.toLowerCase().includes(query)
+        return (
+          member.name.toLowerCase().includes(query) ||
+          member.designation.toLowerCase().includes(query)
+        );
+      })
+      .sort(
+        (a, b) =>
+          rosterOrderIndex.get(a.name) - rosterOrderIndex.get(b.name)
       );
-    });
   }, [search]);
 
   const showFounder =
     !search.trim() ||
     founder.name.toLowerCase().includes(search.trim().toLowerCase()) ||
     founder.designation.toLowerCase().includes(search.trim().toLowerCase());
+
+  const showPresident =
+    !search.trim() ||
+    `${president.name} ${president.designation} ${president.description}`
+      .toLowerCase()
+      .includes(search.trim().toLowerCase());
+
+  const showRepresentative =
+    !search.trim() ||
+    `${representative.name} ${representative.designation} ${representative.description}`
+      .toLowerCase()
+      .includes(search.trim().toLowerCase());
 
   return (
     <main className="executive-page">
@@ -529,6 +581,23 @@ export default function ExecutiveMembers() {
           animation: emFadeUp 1s ease both;
         }
 
+        .executive-page .founder-section--compact {
+          max-width: 820px;
+        }
+
+        .executive-page .founder-section--compact .founder-image-area {
+          min-height: 420px;
+          padding: 24px;
+        }
+
+        .executive-page .founder-section--compact .founder-image-area img {
+          height: 380px;
+        }
+
+        .executive-page .founder-section--compact .founder-content {
+          padding: 36px;
+        }
+
         .executive-page .founder-card {
           position: relative;
           display: grid;
@@ -549,8 +618,8 @@ export default function ExecutiveMembers() {
         }
 
         .executive-page .founder-image-area {
-          min-height: 420px;
-          padding: 30px;
+          min-height: 520px;
+          padding: 20px;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -560,7 +629,7 @@ export default function ExecutiveMembers() {
 
         .executive-page .founder-image-area img {
           width: 100%;
-          height: 360px;
+          height: 480px;
           object-fit: contain;
           transition: transform .7s ease;
         }
@@ -904,11 +973,24 @@ export default function ExecutiveMembers() {
           }
 
           .executive-page .founder-image-area {
-            min-height: 300px;
+            min-height: 390px;
+            padding: 20px;
           }
 
           .executive-page .founder-image-area img {
-            height: 270px;
+            height: 350px;
+          }
+
+          .executive-page .founder-section--compact .founder-image-area {
+            min-height: 310px;
+          }
+
+          .executive-page .founder-section--compact .founder-image-area img {
+            height: 280px;
+          }
+
+          .executive-page .founder-section--compact .founder-content {
+            padding: 24px 20px;
           }
 
           .executive-page .founder-content {
@@ -1004,6 +1086,46 @@ export default function ExecutiveMembers() {
             </div>
           )}
 
+          {showPresident && (
+            <div className="founder-section founder-section--compact">
+              <div className="founder-card">
+                <div className="founder-image-area">
+                  <MemberImage member={president} featured />
+                </div>
+                <div className="founder-content">
+                  <span className="founder-badge">
+                    {president.designation}
+                  </span>
+                  <h3>{president.name}</h3>
+                  <div className="founder-designation">
+                    శ్రీ శ్రీ కళావేదిక
+                  </div>
+                  <p>{president.description}</p>
+                  <div className="founder-quote">
+                    {president.quote}
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {showRepresentative && (
+            <div className="founder-section founder-section--compact">
+              <div className="founder-card">
+                <div className="founder-image-area">
+                  <MemberImage member={representative} featured />
+                </div>
+                <div className="founder-content">
+                  <span className="founder-badge">
+                    {representative.designation}
+                  </span>
+                  <h3>{representative.name}</h3>
+                  <p>{representative.description}</p>
+                </div>
+              </div>
+            </div>
+          )}
+
           {/* SEARCH */}
           <div className="search-wrap">
             <input
@@ -1016,7 +1138,7 @@ export default function ExecutiveMembers() {
           </div>
 
           <div className="member-count">
-            {filteredMembers.length + (showFounder ? 1 : 0)} మంది కార్యవర్గ సభ్యులు
+            {filteredMembers.length + (showFounder ? 1 : 0) + (showPresident ? 1 : 0) + (showRepresentative ? 1 : 0)} మంది కార్యవర్గ సభ్యులు
           </div>
 
           {/* MEMBER CARDS */}
@@ -1037,17 +1159,21 @@ export default function ExecutiveMembers() {
                     <div className="designation">
                       {member.designation}
                     </div>
-                    <p className="member-description">
-                      {member.description}
-                    </p>
-                    <div className="member-quote">
-                      “{member.quote}”
-                    </div>
+                    {member.description && (
+                      <p className="member-description">
+                        {member.description}
+                      </p>
+                    )}
+                    {member.quote && (
+                      <div className="member-quote">
+                        “{member.quote}”
+                      </div>
+                    )}
                   </div>
                 </article>
               ))
             ) : (
-              !showFounder && (
+              !showFounder && !showPresident && !showRepresentative && (
                 <div className="empty-state">
                   మీరు వెతికిన సభ్యుల వివరాలు లభించలేదు.
                   దయచేసి మరో పేరుతో ప్రయత్నించండి.

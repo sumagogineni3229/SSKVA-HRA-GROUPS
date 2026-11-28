@@ -14,8 +14,8 @@ import {
   Star,
 } from "lucide-react";
 
-import cultureMainImage from "../assets/aboutus/culture-main.jpg";
-import cultureSideImage from "../assets/aboutus/culture-side.jpg";
+import cultureMainImage from "../assets/about-culture-dance-group.jpeg";
+import cultureSideImage from "../assets/about-culture-dance-feature.jpeg";
 import founderRecognition from "../assets/aboutus/founder-recognition.jpg";
 import kolatam from "../assets/aboutus/kolatam.png";
 import writings from "../assets/aboutus/writings.jpg";
@@ -1250,21 +1250,6 @@ const pageStyles = `
   font-weight: 400;
 }
 
-.ssk-location.upcoming {
-  background:
-    rgba(228,196,123,.08);
-}
-
-.ssk-location small {
-  display: block;
-
-  margin-top: 7px;
-
-  color: var(--ssk-gold-light);
-
-  font-size: 8px;
-}
-
 .ssk-world-note {
   position: relative;
 
@@ -1431,29 +1416,24 @@ const pageStyles = `
   font-weight: 500;
 }
 
+.ssk-origin-tagline {
+  display: block;
+
+  margin-top: 14px;
+
+  color: var(--ssk-gold);
+
+  font-size: 15px;
+
+  line-height: 1.9;
+}
+
 .ssk-origin-copy p {
   color: var(--ssk-muted);
 
   font-size: 12px;
 
   line-height: 2.1;
-}
-
-.ssk-origin-quote {
-  margin-top: 25px;
-
-  padding-top: 20px;
-
-  border-top:
-    1px solid var(--ssk-line);
-
-  color: var(--ssk-gold);
-
-  font-family:
-    "Noto Serif Telugu",
-    serif;
-
-  font-size: 15px;
 }
 
 /* =========================================================
@@ -2367,14 +2347,9 @@ function Pillar({
 function Location({
   number,
   place,
-  upcoming = false,
 }) {
   return (
-    <div
-      className={`ssk-location ${
-        upcoming ? "upcoming" : ""
-      }`}
-    >
+    <div className="ssk-location">
 
       <span className="ssk-location-number">
         {number}
@@ -2385,12 +2360,6 @@ function Location({
       <strong>
         {place}
       </strong>
-
-      {upcoming && (
-        <small>
-          త్వరలో
-        </small>
-      )}
 
     </div>
   );
@@ -2746,28 +2715,28 @@ export default function About() {
             <div className="ssk-pillar-grid">
 
               <Pillar
-                number="౦౧"
+                number="01"
                 icon={Feather}
                 title="సాహిత్యం"
                 text="కవిత్వం, కథ, రచన, పుస్తకాలు మరియు సాహిత్య చర్చలకు విశాలమైన వేదిక."
               />
 
               <Pillar
-                number="౦౨"
+                number="02"
                 icon={Sparkles}
                 title="సంస్కృతి"
                 text="తెలుగు సంప్రదాయాలు, జానపద కళలు మరియు సాంస్కృతిక వారసత్వాన్ని పరిరక్షించడం."
               />
 
               <Pillar
-                number="౦౩"
+                number="03"
                 icon={Users}
                 title="ప్రతిభ"
                 text="కొత్త రచయితలు, యువ కవులు మరియు కళాకారులను గుర్తించి నిరంతరం ప్రోత్సహించడం."
               />
 
               <Pillar
-                number="౦౪"
+                number="04"
                 icon={HeartHandshake}
                 title="సేవ"
                 text="సాహిత్యం మరియు కళలతో పాటు సామాజిక సేవను సంస్థ ధర్మంగా కొనసాగించడం."
@@ -2828,11 +2797,11 @@ export default function About() {
             <p className="ssk-world-intro">
 
               ఆంధ్రప్రదేశ్, తెలంగాణ రాష్ట్రాలతో పాటు
-              కర్ణాటక, తమిళనాడు, ఢిల్లీ, మైసూరు
+              కర్ణాటక, తమిళనాడు, ఢిల్లీ, మైసూరు, ముంబై
               ప్రాంతాల్లో విజయవంతంగా సాహిత్య
               మహాసభలు నిర్వహించిన ఈ సంస్థ,
               విదేశాల్లో కువైట్, దుబాయ్,
-              మలేషియా దేశాల్లో కూడా తెలుగు
+              మలేషియా, ఫిన్లాండ్ దేశాల్లో కూడా తెలుగు
               సాహిత్య పతాకాన్ని ఎగురవేసింది.
 
             </p>
@@ -2845,59 +2814,63 @@ export default function About() {
             <div className="ssk-world-path">
 
               <Location
-                number="౦౧"
+                number="01"
                 place="ఆంధ్రప్రదేశ్"
               />
 
               <Location
-                number="౦౨"
+                number="02"
                 place="తెలంగాణ"
               />
 
               <Location
-                number="౦౩"
+                number="03"
                 place="కర్ణాటక"
               />
 
               <Location
-                number="౦౪"
+                number="04"
                 place="తమిళనాడు"
               />
 
               <Location
-                number="౦౫"
+                number="05"
                 place="ఢిల్లీ"
               />
 
               <Location
-                number="౦౬"
+                number="06"
                 place="మైసూరు"
               />
 
               <Location
-                number="౦౭"
+                number="07"
                 place="కువైట్"
               />
 
               <Location
-                number="౦౮"
+                number="08"
                 place="దుబాయ్"
               />
 
               <Location
-                number="౦౯"
+                number="09"
                 place="మలేషియా"
               />
 
               <Location
-                number="౧౦"
+                number="10"
                 place="ఫిన్లాండ్"
               />
 
               <Location
-                number="౧౧"
+                number="11"
                 place="అమెరికా"
-                upcoming
+              />
+
+              <Location
+                number="12"
+                place="ముంబై"
               />
 
             </div>
@@ -2908,10 +2881,6 @@ export default function About() {
           <Reveal delay="ssk-delay-3">
 
             <div className="ssk-world-note">
-
-              <span>
-                త్వరలో...
-              </span>
 
               <strong>
                 అమెరికాలో మరో ప్రపంచ తెలుగు
@@ -2968,7 +2937,7 @@ export default function About() {
               </div>
 
               <div className="ssk-journey-number">
-                ౦౧
+                01
               </div>
 
             </div>
@@ -3005,6 +2974,11 @@ export default function About() {
                   శ్రీ లక్ష్మి
                   <br />
                   నరసింహస్వామి ఆలయం
+                  <span className="ssk-origin-tagline">
+                    ఒక చిన్న అడుగు...
+                    <br />
+                    ఒక మహత్తర ప్రయాణానికి నాంది.
+                  </span>
 
                 </h3>
 
@@ -3019,13 +2993,6 @@ export default function About() {
 
                 </p>
 
-                <div className="ssk-origin-quote">
-
-                  “ఒక చిన్న అడుగు...
-                  ఒక మహత్తర ప్రయాణానికి నాంది.”
-
-                </div>
-
               </div>
 
             </div>
@@ -3038,42 +3005,42 @@ export default function About() {
             <div className="ssk-timeline">
 
               <TimelineItem
-                number="౦౧"
+                number="01"
                 icon={BookOpen}
                 title="నెలనెలా సాహిత్య, సాంస్కృతిక కార్యక్రమాలు"
                 text="నెలనెలా నిరంతరంగా సాహిత్య, సాంస్కృతిక, సామాజిక సేవా కార్యక్రమాల నిర్వహణ."
               />
 
               <TimelineItem
-                number="౦౨"
+                number="02"
                 icon={Feather}
                 title="కవి సమ్మేళనాలు"
                 text="కవిసమ్మేళనాలు, సాహిత్య సదస్సులు మరియు సృజనాత్మక చర్చలకు వేదిక."
               />
 
               <TimelineItem
-                number="౦౩"
+                number="03"
                 icon={PenLine}
                 title="పుస్తకావిష్కరణలు"
                 text="రచయితల సృజనకు గుర్తింపు కల్పిస్తూ పుస్తకావిష్కరణలు మరియు సాహిత్య కార్యక్రమాలు."
               />
 
               <TimelineItem
-                number="౦౪"
+                number="04"
                 icon={Sparkles}
                 title="రంగస్థల కళాకారుల ప్రదర్శనలు"
                 text="రంగస్థల కళాకారుల ప్రతిభకు ప్రోత్సాహం కల్పిస్తూ కళా ప్రదర్శనలకు వేదిక."
               />
 
               <TimelineItem
-                number="౦౫"
+                number="05"
                 icon={Globe2}
                 title="జాతీయ, అంతర్జాతీయ సాహిత్య మహాసభలు"
                 text="జాతీయ, అంతర్జాతీయ స్థాయిలో తెలుగు సాహిత్య మహాసభల నిర్వహణ."
               />
 
               <TimelineItem
-                number="౦౬"
+                number="06"
                 icon={Users}
                 title="కొత్త రచయితలు, యువ కవులు, కళాకారులకు ప్రోత్సాహం"
                 text="కొత్త ప్రతిభను గుర్తించి, గౌరవించి, వారి సృజనకు ప్రపంచ వేదికను అందించడం."
