@@ -39,7 +39,7 @@ const members = [
   },
   {
     name: "గుండాల రాకేష్",
-    designation: "National Organizing Secretary",
+    designation: "జాతీయ ఆర్గనైజింగ్ కార్యదర్శి",
     image: "గుండాల రాకేష్ .png",
     description:
       "ఆలోచనను కార్యరూపంలోకి తీసుకురావడమే నిజమైన కార్యదక్షత. కార్యక్రమాల సమన్వయం, నిర్వహణ మరియు సంస్థాగత అనుబంధానికి ప్రాధాన్యతనిస్తూ ముందుకు సాగుతున్నారు.",
@@ -47,7 +47,7 @@ const members = [
   },
   {
     name: "గరిమెళ్ల రాజేంద్ర ప్రసాద్",
-    designation: "Youth Wing President",
+    designation: "జాతీయ యువజన విభాగం అధ్యక్షుడు",
     image: "గరిమెళ్ల రాజేంద్ర ప్రసాద్.png",
     description:
       "యువతలోని ఆలోచనలకు అవకాశాలు కల్పించడం, కొత్త తరంలో సాహిత్య ఆసక్తిని పెంపొందించడం ఒక గొప్ప భవిష్యత్తుకు పునాది. ఆ యువ సృజనాత్మకతకు వేదిక కల్పించే ఆశయంతో ముందుకు సాగుతున్నారు.",
@@ -55,7 +55,7 @@ const members = [
   },
   {
     name: "గుత్తా హరి సర్వోత్తమ నాయుడు",
-    designation: "State President",
+    designation: "జాతీయ ఉపాధ్యక్షులు, ఆంధ్రప్రదేశ్ రాష్ట్ర అధ్యక్షుడు",
     image: "గుత్తా హరి సర్వోత్తమ నాయుడు.png",
     description:
       "ప్రాంతీయ ప్రతిభకు విస్తృతమైన గుర్తింపు రావాలనే ఆశయంతో సాహిత్య, సాంస్కృతిక కార్యక్రమాల విస్తరణకు ప్రాధాన్యతనిస్తున్నారు.",
@@ -63,15 +63,15 @@ const members = [
   },
   {
     name: "ఓ కోయిలా నవీన్",
-    designation: "Executive Member",
+    designation: "శ్రీ శ్రీ కళావేదిక – జాతీయ అడ్వైజరీ కార్యదర్శి",
     image: "ఓ కోయిలా నవీన్ .png",
     description:
-      "ప్రతి మంచి ఆలోచనకు ప్రోత్సాహం అవసరం. సృజనాత్మకతను గౌరవిస్తూ, సంస్థ ఆశయాల పట్ల నిబద్ధతతో ముందుకు సాగే కార్యవర్గ భాగస్వామిగా ఉన్నారు.",
+      "ప్రముఖ కవి • రచయిత • సంగీత దర్శకుడు • గాయకుడు",
     quote: "చిన్న ప్రోత్సాహం... ఒక గొప్ప ప్రతిభకు ఆరంభం.",
   },
   {
     name: "కట్ల భాగ్యలక్ష్మి",
-    designation: "Executive Member",
+    designation: "జాతీయ అధ్యక్షురాలు, శ్రీ శ్రీ కళాపీఠం; తెలంగాణ రాష్ట్ర అధ్యక్షురాలు",
     image: "కట్ల భాగ్యలక్ష్మి.png",
     description:
       "మహిళా ప్రతిభకు మరింత గుర్తింపు, సృజనాత్మకతకు సముచిత గౌరవం లభించాలనే స్ఫూర్తిదాయక ఆలోచనలకు ప్రాధాన్యతనిస్తున్నారు.",
@@ -79,15 +79,23 @@ const members = [
   },
   {
     name: "కేతా శ్రీనివాస రావు",
-    designation: "Executive Member",
+    designation: "జాతీయ కో-ఆర్డినేటర్",
     image: "కేతా శ్రీనివాస రావు.png",
     description:
       "భాషను ప్రేమించడం అంటే మన సంస్కృతిని గౌరవించడం. తెలుగు సాహిత్య విలువలు తరతరాలకు చేరాలనే ఆశయంతో సంస్థతో అనుబంధంగా ఉన్నారు.",
     quote: "భాష బతికితే... భావజాలం తరతరాలకు బతుకుతుంది.",
   },
   {
+    name: "సముద్రాల గురు ప్రసాద్",
+    designation: "జాతీయ ఆర్గనైజింగ్ కార్యదర్శి",
+    image: "samudrala-guru-prasad.jpeg",
+    description:
+      "జాతీయ ఆర్గనైజింగ్ కార్యదర్శిగా సాహిత్య, సాంస్కృతిక కార్యక్రమాల సమన్వయానికి కృషి చేస్తూ, సంస్థ లక్ష్యాల సాధనకు తోడ్పడుతున్నారు.",
+    quote: "సమన్వయంతో ముందుకు సాగితే... ప్రతి కార్యక్రమం విజయవంతమవుతుంది.",
+  },
+  {
     name: "కొలిచిన రామ జగన్నాథ్",
-    designation: "Executive Member",
+    designation: "జాతీయ కార్యదర్శి",
     image: "కొలిచిన రామ  జగన్నాథ్.png",
     description:
       "కలిసికట్టుగా పనిచేసే మనస్తత్వమే ఒక ఉద్యమానికి బలం. సాహిత్య సమావేశాలు, సాంస్కృతిక కార్యక్రమాలు మరియు సంస్థ అభివృద్ధి ప్రయాణంలో భాగస్వామిగా ఉన్నారు.",
@@ -95,7 +103,7 @@ const members = [
   },
   {
     name: "చప్పిడి రాజశేఖర్",
-    designation: "Executive Member",
+    designation: "అంతర్జాతీయ గౌరవ అధ్యక్షుడు – ఎన్నారై సెల్",
     image: "చప్పిడి రాజశేఖర్.png",
     description:
       "సృజనాత్మకతకు గౌరవం, కళాకారులకు ప్రోత్సాహం, సాహిత్యానికి ఆదరణ అనే విలువలను ముందుకు తీసుకెళ్లే సంస్థ ప్రయాణంలో భాగస్వామిగా ఉన్నారు.",
@@ -103,7 +111,7 @@ const members = [
   },
   {
     name: "చిందం సునీత",
-    designation: "Executive Member",
+    designation: "జాతీయ కార్యదర్శి",
     image: "చిందం  సునీత .png",
     description:
       "సంస్కృతి అనేది మన జీవితాల ప్రతిబింబం. మహిళల సృజనాత్మక భాగస్వామ్యం, కళా అభిరుచి మరియు సాంస్కృతిక చైతన్యానికి ప్రాధాన్యతనిస్తున్నారు.",
@@ -111,13 +119,14 @@ const members = [
   },
   {
     name: "జి. రామమూర్తి",
-    designation: "జాతీయ గౌరవ సలహాదారు • శ్రీ శ్రీ కళావేదిక",
+    designation: "జాతీయ గౌరవ సలహాదారు",
     image: "జి. రామమూర్తి.png",
     description: "ప్రముఖ కవి • ఉపన్యాసకుడు • మోటివేషనల్ స్పీకర్",
+    quote: "కవిత్వం మనసులను కలుపుతుంది... మాట సమాజాన్ని మేల్కొలుపుతుంది.",
   },
   {
     name: "డా. ఎర్ర సతీష్",
-    designation: "Executive Member",
+    designation: "జాతీయ కార్యనిర్వాహణ కార్యదర్శి",
     image: "డా. ఎర్ర సతీష్.png",
     description:
       "జ్ఞానం, ఆలోచన మరియు సామాజిక స్పృహ కలిసినప్పుడే సాహిత్యం మరింత అర్థవంతమవుతుంది. అలాంటి సృజనాత్మక వాతావరణానికి తన సహకారాన్ని అందిస్తున్నారు.",
@@ -125,23 +134,14 @@ const members = [
   },
   {
     name: "డా. కావూరి శ్రీనివాస శర్మ",
-    designation: "Executive Member",
+    designation: "శ్రీ శ్రీ కళావేదిక – గౌరవ సలహాదారులు",
     image: "డా. కావూరి శ్రీనివాస శర్మ.png",
-    description:
-      "సాహిత్యం అనేది కేవలం పదాల సమాహారం కాదు, అది తరాల అనుభవాల నిధి. భాషా విలువలు, సాహిత్య చైతన్యానికి ప్రాధాన్యతనిస్తున్నారు.",
+    description: "శ్రీనాధుని వంశీయులు",
     quote: "అక్షరాన్ని గౌరవిస్తే... ఆలోచనకు అమరత్వం లభిస్తుంది.",
   },
   {
-    name: "డా. టి. పార్థ సారధి",
-    designation: "Executive Member",
-    image: "డా. టి. పార్ధ సారధి.png",
-    description:
-      "సంస్థ లక్ష్యాలకు ఆలోచనాత్మక సహకారం అందిస్తూ, సాహిత్య మరియు సాంస్కృతిక కార్యక్రమాల అభివృద్ధికి మద్దతుగా నిలుస్తున్నారు.",
-    quote: "సంకల్పం ఉన్నచోట... సాధనకు కొత్త మార్గం ఉంటుంది.",
-  },
-  {
     name: "డా. గుగాంపు",
-    designation: "Executive Member",
+    designation: "కువైట్ దేశ ప్రతినిధి",
     image: "డా. గుగాంపు.png",
     description:
       "సాహిత్య సంభాషణలు, ఆలోచనల మార్పిడి మరియు సాంస్కృతిక పరిచయాల ద్వారా సృజనాత్మక వాతావరణం బలోపేతం కావాలనే ఆశయంతో అనుబంధంగా ఉన్నారు.",
@@ -149,7 +149,7 @@ const members = [
   },
   {
     name: "డా. పుల్లేటికుర్తి ఎస్.వి. శ్రీనుబాబు",
-    designation: "Executive Member",
+    designation: "జాతీయ చీఫ్ కోఆర్డినేటర్",
     image: "డా. పుల్లేటికుర్తి ఎస్. వి. శ్రీనుబాబు.png",
     description:
       "సామాజిక విలువలు, సాహిత్య స్పృహ మరియు మానవీయ ఆలోచనలకు ప్రాధాన్యతనిస్తూ సంస్థ ఆశయాలకు తన సహకారాన్ని అందిస్తున్నారు.",
@@ -157,7 +157,7 @@ const members = [
   },
   {
     name: "డా. శ్రీనివాస్ వాసుదేవ్",
-    designation: "Executive Member",
+    designation: "జాతీయ సలహాదారులు",
     image: "డా. శ్రీనివాస్ వాసుదేవ్.png",
     description:
       "సాహితీవేత్తల మధ్య అనుబంధం పెంపొందడం, తెలుగు భాషా చైతన్యం విస్తరించడం ద్వారా సాహిత్య సమాజం మరింత బలపడాలనే ఆశయంతో ఉన్నారు.",
@@ -165,7 +165,7 @@ const members = [
   },
   {
     name: "డా. బాల చంద్ర సాదే",
-    designation: "Executive Member",
+    designation: "జాతీయ కల్చరల్ కార్యదర్శి",
     image: "డాక్టర్ బాల చంద్ర సాదే .png",
     description:
       "సాహిత్యం, సంస్కృతి మరియు సామాజిక బాధ్యతల మధ్య అనుబంధాన్ని గుర్తిస్తూ సంస్థ ప్రయాణంలో తన భాగస్వామ్యాన్ని అందిస్తున్నారు.",
@@ -173,15 +173,14 @@ const members = [
   },
   {
     name: "డేబా విజయ్ కుమార్",
-    designation: "Executive Member",
+    designation: "శ్రీ శ్రీ కళావేదిక – జాతీయ కల్చరల్ వింగ్ డైరెక్టర్",
     image: "డేబా విజయ్ కుమార్.png",
-    description:
-      "తెలుగు కళా వైభవం మరింత మందికి చేరాలనే ఆశయంతో సాంస్కృతిక కార్యక్రమాలు మరియు సంస్థ అభివృద్ధి లక్ష్యాలకు మద్దతునిస్తున్నారు.",
+    description: "ప్రముఖ మిమిక్రీ ఆర్టిస్ట్ • సామాజికవేత్త • సాంస్కృతిక సేవకుడు",
     quote: "కళకు వేదిక దొరికితే... ప్రతిభకు కొత్త జీవితం లభిస్తుంది.",
   },
   {
     name: "దీపక్ న్యాతి",
-    designation: "Executive Member",
+    designation: "జాతీయ కల్చరల్ కార్యదర్శి",
     image: "దీపక్ న్యాతి  .png",
     description:
       "కొత్త ఆలోచనలకు స్వాగతం పలుకుతూ, సృజనాత్మకతకు అవకాశాలు కల్పించే సాహిత్య వాతావరణం అభివృద్ధి చెందాలని ఆకాంక్షిస్తున్నారు.",
@@ -189,7 +188,7 @@ const members = [
   },
   {
     name: "నల్లా భాగ్యలక్ష్మి",
-    designation: "Executive Member",
+    designation: "జాతీయ సోషల్ మీడియా కన్వీనర్",
     image: "నల్లా భాగ్యలక్ష్మి .png",
     description:
       "మహిళల సృజనాత్మకతకు గుర్తింపు, సాహిత్య అభిరుచికి ప్రోత్సాహం మరియు సాంస్కృతిక భాగస్వామ్యానికి ప్రాధాన్యతనిస్తున్నారు.",
@@ -197,7 +196,7 @@ const members = [
   },
   {
     name: "నూక సంపత్ కుమార్",
-    designation: "Executive Member",
+    designation: "జాతీయ కార్యనిర్వాహక అధ్యక్షుడు",
     image: "నూక సంపత్ కుమార్.png",
     description:
       "సాహిత్యాన్ని ప్రజలకు మరింత చేరువ చేయాలనే ఆశయంతో తెలుగు భాషాభిమానులు మరియు సృజనాత్మక వ్యక్తుల అనుబంధానికి మద్దతునిస్తున్నారు.",
@@ -205,7 +204,7 @@ const members = [
   },
   {
     name: "నూలి అనుపమ ప్రియదర్శిని",
-    designation: "Executive Member",
+    designation: "జాతీయ గౌరవ అధ్యక్షురాలు",
     image: "నూలి అనుపమ ప్రియదర్శిని.png",
     description:
       "సృజనాత్మక భావాలకు ప్రోత్సాహం, మహిళా ప్రతిభకు గౌరవం మరియు సాహిత్య అనుబంధానికి ప్రాధాన్యతనిస్తూ సంస్థతో ముందుకు సాగుతున్నారు.",
@@ -213,7 +212,7 @@ const members = [
   },
   {
     name: "ఫిజిక్స్ అరుణ్ కుమార్",
-    designation: "Executive Member",
+    designation: "జాతీయ కార్యదర్శి",
     image: "ఫిజిక్స్ అరుణ్ కుమార్.png",
     description:
       "విజ్ఞాన ఆలోచనలు, సృజనాత్మకత మరియు సాహిత్య అభిరుచులు పరస్పరం ప్రేరణనివ్వాలనే భావనకు ప్రాధాన్యతనిస్తున్నారు.",
@@ -221,7 +220,7 @@ const members = [
   },
   {
     name: "బాలార్జున సత్యనారాయణ మాకే",
-    designation: "Executive Member",
+    designation: "జాతీయ ఆర్గనైజింగ్ కార్యదర్శి",
     image: "బాలార్జున సత్యనారాయణ  మాకే.png",
     description:
       "తెలుగు సాహిత్య సంప్రదాయాల పట్ల గౌరవంతో, వాటిని భవిష్యత్ తరాలకు చేరవేసే సంస్థ ఆశయాలకు తోడ్పడుతున్నారు.",
@@ -229,7 +228,7 @@ const members = [
   },
   {
     name: "వి. వరలక్ష్మి",
-    designation: "Executive Member",
+    designation: "జాతీయ అధికార ప్రతినిధి",
     image: "వి . వరలక్ష్మి .png",
     description:
       "సాహిత్యం మరియు సంస్కృతిలో మహిళల భాగస్వామ్యం మరింత విస్తరించాలనే ఆశయంతో సృజనాత్మకతకు, పరస్పర ప్రోత్సాహానికి ప్రాధాన్యతనిస్తున్నారు.",
@@ -237,7 +236,7 @@ const members = [
   },
   {
     name: "వై. కరుణాకర రావు",
-    designation: "Executive Member",
+    designation: "జాతీయ లీగల్ సెల్ కన్వీనర్",
     image: "వై. కరుణాకర రావు.png",
     description:
       "సాహిత్యం, కళలు మరియు సామాజిక సేవ ఒకే వేదికపై కలవాలనే సంస్థ సంకల్పానికి మద్దతుగా తన సహకారాన్ని అందిస్తున్నారు.",
@@ -251,7 +250,17 @@ const president = {
   image: "eeswari-bhushanam.jpeg",
   description:
     "ప్రముఖ కవయిత్రి • రచయిత్రి • సమీక్షకురాలు • విద్యావేత్త",
-  quote: "🏅 రాష్ట్ర ప్రభుత్వ ఉత్తమ ఉపాధ్యాయ అవార్డు గ్రహీత",
+  quote:
+    "🏅 రాష్ట్ర ప్రభుత్వ ఉత్తమ ఉపాధ్యాయ అవార్డు గ్రహీత • ప్రభుత్వ గుర్రం జాషువా కవి అవార్డు గ్రహీత",
+};
+
+const parthaSaradhi = {
+  name: "డా. టి. పార్థ సారధి",
+  designation: "కార్యవర్గ సభ్యుడు",
+  image: "డా. టి. పార్ధ సారధి.png",
+  description:
+    "సంస్థ లక్ష్యాలకు ఆలోచనాత్మక సహకారం అందిస్తూ, సాహిత్య మరియు సాంస్కృతిక కార్యక్రమాల అభివృద్ధికి మద్దతుగా నిలుస్తున్నారు.",
+  quote: "సంకల్పం ఉన్నచోట... సాధనకు కొత్త మార్గం ఉంటుంది.",
 };
 
 const representative = {
@@ -260,11 +269,13 @@ const representative = {
   image: "james-kommu-usa.jpeg",
   description:
     "వ్యాపారవేత్త • ఆరోగ్యరంగ నిర్వాహకుడు • దాతృత్వవేత్త • సినీ నిర్మాత • సమాజ నాయకుడు",
+  quote: "సేవా భావంతో నడిచే నాయకత్వం... సమాజానికి స్ఫూర్తినిస్తుంది.",
 };
 
 const rosterOrder = [
   "నూక సంపత్ కుమార్",
   "కేతా శ్రీనివాస రావు",
+  "సముద్రాల గురు ప్రసాద్",
   "డా. టి. పార్థ సారధి",
   "గుత్తా హరి సర్వోత్తమ నాయుడు",
   "కట్ల భాగ్యలక్ష్మి",
@@ -353,6 +364,12 @@ export default function ExecutiveMembers() {
   const showPresident =
     !search.trim() ||
     `${president.name} ${president.designation} ${president.description}`
+      .toLowerCase()
+      .includes(search.trim().toLowerCase());
+
+  const showParthaSaradhi =
+    !search.trim() ||
+    `${parthaSaradhi.name} ${parthaSaradhi.designation} ${parthaSaradhi.description}`
       .toLowerCase()
       .includes(search.trim().toLowerCase());
 
@@ -596,6 +613,38 @@ export default function ExecutiveMembers() {
 
         .executive-page .founder-section--compact .founder-content {
           padding: 36px;
+        }
+
+        .executive-page .featured-profiles {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+          gap: 20px;
+          margin: 0 auto 80px;
+        }
+
+        .executive-page .featured-profiles .founder-section--compact {
+          width: 100%;
+          max-width: none;
+          height: 100%;
+          margin: 0;
+        }
+
+        .executive-page .featured-profiles .founder-card {
+          grid-template-columns: 1fr;
+          height: 100%;
+        }
+
+        .executive-page .featured-profiles .founder-image-area {
+          min-height: 300px;
+          padding: 16px;
+        }
+
+        .executive-page .featured-profiles .founder-image-area img {
+          height: 270px;
+        }
+
+        .executive-page .featured-profiles .founder-content {
+          padding: 24px 18px;
         }
 
         .executive-page .founder-card {
@@ -993,6 +1042,18 @@ export default function ExecutiveMembers() {
             padding: 24px 20px;
           }
 
+          .executive-page .featured-profiles {
+            margin-bottom: 60px;
+          }
+
+          .executive-page .featured-profiles .founder-image-area {
+            min-height: 310px;
+          }
+
+          .executive-page .featured-profiles .founder-image-area img {
+            height: 280px;
+          }
+
           .executive-page .founder-content {
             padding: 28px 22px;
           }
@@ -1086,45 +1147,73 @@ export default function ExecutiveMembers() {
             </div>
           )}
 
-          {showPresident && (
-            <div className="founder-section founder-section--compact">
-              <div className="founder-card">
-                <div className="founder-image-area">
-                  <MemberImage member={president} featured />
-                </div>
-                <div className="founder-content">
-                  <span className="founder-badge">
-                    {president.designation}
-                  </span>
-                  <h3>{president.name}</h3>
-                  <div className="founder-designation">
-                    శ్రీ శ్రీ కళావేదిక
+          <div className="featured-profiles">
+            {showPresident && (
+              <div className="founder-section founder-section--compact">
+                <div className="founder-card">
+                  <div className="founder-image-area">
+                    <MemberImage member={president} featured />
                   </div>
-                  <p>{president.description}</p>
-                  <div className="founder-quote">
-                    {president.quote}
+                  <div className="founder-content">
+                    <span className="founder-badge">
+                      {president.designation}
+                    </span>
+                    <h3>{president.name}</h3>
+                    <div className="founder-designation">
+                      శ్రీ శ్రీ కళావేదిక
+                    </div>
+                    <p>{president.description}</p>
+                    <div className="founder-quote">
+                      {president.quote}
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          )}
+            )}
 
-          {showRepresentative && (
-            <div className="founder-section founder-section--compact">
-              <div className="founder-card">
-                <div className="founder-image-area">
-                  <MemberImage member={representative} featured />
-                </div>
-                <div className="founder-content">
-                  <span className="founder-badge">
-                    {representative.designation}
-                  </span>
-                  <h3>{representative.name}</h3>
-                  <p>{representative.description}</p>
+            {showParthaSaradhi && (
+              <div className="founder-section founder-section--compact">
+                <div className="founder-card">
+                  <div className="founder-image-area">
+                    <MemberImage member={parthaSaradhi} featured />
+                  </div>
+                  <div className="founder-content">
+                    <span className="founder-badge">
+                      {parthaSaradhi.designation}
+                    </span>
+                    <h3>{parthaSaradhi.name}</h3>
+                    <div className="founder-designation">
+                      శ్రీ శ్రీ కళావేదిక
+                    </div>
+                    <p>{parthaSaradhi.description}</p>
+                    <div className="founder-quote">
+                      “{parthaSaradhi.quote}”
+                    </div>
+                  </div>
                 </div>
               </div>
-            </div>
-          )}
+            )}
+
+            {showRepresentative && (
+              <div className="founder-section founder-section--compact">
+                <div className="founder-card">
+                  <div className="founder-image-area">
+                    <MemberImage member={representative} featured />
+                  </div>
+                  <div className="founder-content">
+                    <span className="founder-badge">
+                      {representative.designation}
+                    </span>
+                    <h3>{representative.name}</h3>
+                    <p>{representative.description}</p>
+                    <div className="founder-quote">
+                      “{representative.quote}”
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
 
           {/* SEARCH */}
           <div className="search-wrap">
@@ -1138,7 +1227,7 @@ export default function ExecutiveMembers() {
           </div>
 
           <div className="member-count">
-            {filteredMembers.length + (showFounder ? 1 : 0) + (showPresident ? 1 : 0) + (showRepresentative ? 1 : 0)} మంది కార్యవర్గ సభ్యులు
+            {filteredMembers.length + (showFounder ? 1 : 0) + (showPresident ? 1 : 0) + (showParthaSaradhi ? 1 : 0) + (showRepresentative ? 1 : 0)} మంది కార్యవర్గ సభ్యులు
           </div>
 
           {/* MEMBER CARDS */}
@@ -1173,7 +1262,10 @@ export default function ExecutiveMembers() {
                 </article>
               ))
             ) : (
-              !showFounder && !showPresident && !showRepresentative && (
+              !showFounder &&
+              !showPresident &&
+              !showParthaSaradhi &&
+              !showRepresentative && (
                 <div className="empty-state">
                   మీరు వెతికిన సభ్యుల వివరాలు లభించలేదు.
                   దయచేసి మరో పేరుతో ప్రయత్నించండి.

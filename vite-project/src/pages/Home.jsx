@@ -647,7 +647,7 @@ export default function Home() {
             <div className="founder-song-content">
               <div className="song-music-mark">♪</div>
               <span className="song-small-label">శ్రీ శ్రీ కళావేదిక</span>
-              <h3>అక్షర సేవకు<br />ఒక గీత నివాళి</h3>
+              <h3>సాహితీ సేవకు అక్షర సత్కారం</h3>
               <p>సాహిత్యానికి సేవగా, కళలకు వేదికగా, తెలుగు భాషా సంస్కృతికి వారసత్వంగా నిలుస్తున్న శ్రీ శ్రీ కళావేదిక ప్రస్థానంలో కళారత్న కత్తిమండ ప్రతాప్ కుమార్ గారి సేవా స్ఫూర్తిని ప్రతిబింబించే ప్రత్యేక గీతం.</p>
               <div className="song-divider"><span /><b>ప్రతిభ మీది...పట్టాభిషేకం మాది...</b><span /></div>
               <a href="https://youtu.be/9FlyRpn78kA" target="_blank" rel="noopener noreferrer" className="song-youtube-button">యూట్యూబ్‌లో చూడండి <ArrowUpRight size={16} /></a>
@@ -1013,7 +1013,7 @@ export default function Home() {
               </span>
 
               <h2>
-                ప్రతాపగారికి లభించిన పురస్కారాలు ఆయన చేసిన సేవలకు లభించిన గుర్తింపులు.
+                ప్రతాప్ గారికి లభించిన పురస్కారాలు ఆయన చేసిన సేవలకు లభించిన గుర్తింపులు.
               </h2>
 
             </div>
