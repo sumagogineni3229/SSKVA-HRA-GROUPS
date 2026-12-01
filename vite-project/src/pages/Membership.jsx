@@ -134,7 +134,7 @@ ${form.message || "లేదు"}
     `.trim();
 
     const whatsappURL =
-      "https://wa.me/919000343095?text=" +
+      "https://wa.me/919666889132?text=" +
       encodeURIComponent(message);
 
     window.open(whatsappURL, "_blank", "noopener,noreferrer");
@@ -1076,8 +1076,8 @@ ${form.message || "లేదు"}
                 <div>
                   ఫోన్ నంబర్
                   <br />
-                  <a href="tel:+919000343095">
-                    +91 90003 43095
+                  <a href="tel:+919666889132">
+                    +91 96668 89132
                   </a>
                 </div>
 

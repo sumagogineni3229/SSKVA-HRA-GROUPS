@@ -22,7 +22,7 @@ import AndhraPradeshChapters from "./pages/AndhraPradeshChapters";
 import TelanganaChapters from "./pages/TelanganaChapters";
 
 export default function App() {
-  const whatsappNumber = "919000343095";
+  const whatsappNumber = "919666889132";
 
   const whatsappMessage =
     "నమస్కారం శ్రీ శ్రీ కళావేదిక గురించి మరింత సమాచారం కావాలి.";

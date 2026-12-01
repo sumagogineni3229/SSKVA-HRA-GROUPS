@@ -91,7 +91,7 @@ export default function Footer() {
 
             <div className="footer-contact">
               <span>ఫోన్</span>
-              <p>+91 9676272283</p>
+              <p>+91 96668 89132</p>
             </div>
 
             <div className="footer-contact">
@@ -106,9 +106,20 @@ export default function Footer() {
       {/* FOOTER BOTTOM */}
       <div className="footer-bottom">
         <div className="footer-bottom-container">
-          <p>
+          <p className="footer-copyright">
             © {new Date().getFullYear()} శ్రీ శ్రీ కళావేదిక.
             సర్వహక్కులు భద్రం.
+          </p>
+
+          <p className="footer-credit-wrapper">
+            <a
+              href="https://www.hragroups.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-credit"
+            >
+              Designed and managed by HRA GROUPS PRIVATE LIMITED
+            </a>
           </p>
 
           <button
@@ -260,9 +271,9 @@ export default function Footer() {
         .footer-bottom-container {
           width: min(1180px, 92%);
           margin: auto;
-          display: flex;
+          display: grid;
+          grid-template-columns: 1fr auto 1fr;
           align-items: center;
-          justify-content: space-between;
           gap: 15px;
         }
 
@@ -271,6 +282,23 @@ export default function Footer() {
           font-size: 11px;
           line-height: 1.8;
           margin: 0;
+        }
+
+        .footer-credit-wrapper {
+          text-align: center;
+        }
+
+        .footer-bottom button {
+          justify-self: end;
+        }
+
+        .footer-bottom .footer-credit {
+          color: #D8B66C;
+          text-decoration: none;
+        }
+
+        .footer-bottom .footer-credit:hover {
+          text-decoration: underline;
         }
 
         .footer-bottom button {
@@ -314,8 +342,22 @@ export default function Footer() {
           }
 
           .footer-bottom-container {
-            flex-direction: column;
-            align-items: flex-start;
+            grid-template-columns: 1fr;
+            align-items: center;
+            text-align: center;
+          }
+
+          .footer-credit-wrapper {
+            order: 2;
+          }
+
+          .footer-bottom button {
+            justify-self: center;
+            order: 3;
+          }
+
+          .footer-copyright {
+            order: 1;
           }
 
           .footer-brand img {

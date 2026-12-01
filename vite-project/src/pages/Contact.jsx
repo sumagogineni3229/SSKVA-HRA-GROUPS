@@ -36,7 +36,7 @@ ${form.message}
     `.trim();
 
     const url =
-      "https://wa.me/919000343095?text=" +
+      "https://wa.me/919666889132?text=" +
       encodeURIComponent(message);
 
     window.open(url, "_blank", "noopener,noreferrer");
@@ -651,8 +651,8 @@ ${form.message}
               <div className="info-symbol">☎</div>
               <h3>ఫోన్ ద్వారా</h3>
               <p>
-                <a href="tel:+919000343095">
-                  +91 90003 43095
+                <a href="tel:+919666889132">
+                  +91 96668 89132
                 </a>
               </p>
             </article>
@@ -672,7 +672,7 @@ ${form.message}
               <h3>WhatsApp ద్వారా</h3>
               <p>
                 <a
-                  href="https://wa.me/919000343095"
+                  href="https://wa.me/919666889132"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -724,8 +724,8 @@ ${form.message}
                   <span className="aside-detail-icon">☎</span>
                   <div>
                     <strong>ఫోన్ నంబర్</strong>
-                    <a href="tel:+919000343095">
-                      +91 90003 43095
+                    <a href="tel:+919666889132">
+                      +91 96668 89132
                     </a>
                   </div>
                 </div>
